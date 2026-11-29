@@ -1,6 +1,7 @@
 export type ProductLifecycle =
   | "public_showcase"
   | "store_available"
+  | "store_review"
   | "flagship_preparing"
   | "final_tuning"
   | "development"
@@ -145,6 +146,26 @@ export const products: Product[] = [
     priceLabel: "¥150",
   },
   {
+    slug: "zelux",
+    name: "ZeLux",
+    subtitle: "KEEP-AWAKE SCREEN-OFF & AUDIO MUTE UTILITY FOR WINDOWS",
+    category: "store_app",
+    lifecycle: "store_review",
+    shortDescription:
+      "裏の作業や通信を止めずに画面OFF＆ワンクリック消音できる超軽量Windowsユーティリティです。PCの電源方式を自動判別し、暗転＋輝度0%と物理消灯を切り替えて使えます。",
+    description:
+      "近年のWindowsノートPC（Modern Standby対応機）で画面を消すとシステム全体がスリープに入り、ダウンロード・ビルド・リモート作業などの通信が止まってしまう問題を解決する超軽量デスクトップツールです。",
+    href: "/products/zelux",
+    ctaLabel: "詳細・入手先を見る",
+    ctaHref: "/products/zelux",
+    showOnHome: true,
+    showOnProducts: true,
+    priority: 3,
+    aliases: ["ZeLux", "ゼラックス", "画面OFF", "スクリーンオフ", "ミュート", "Keep-Awake"],
+    storeUrl: "https://github.com/NEXSPACE-y/ZeLux",
+    priceLabel: "無料 / GitHub OSS 公開中",
+  },
+  {
     slug: "crmtaskchecker",
     name: "CRMタスクチェッカー",
     subtitle: "Customer Follow-up Task Manager for iOS",
@@ -219,6 +240,7 @@ export const products: Product[] = [
 export const lifecycleLabels: Record<ProductLifecycle, string> = {
   public_showcase: "Public Showcase / 評価版バイナリ公開中",
   store_available: "Microsoft Storeで購入可能",
+  store_review: "GitHub公開中 / Microsoft Store審査中",
   flagship_preparing: "提供準備・商品化設計中",
   final_tuning: "販売用最終チューニング中",
   development: "開発・試作中",

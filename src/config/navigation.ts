@@ -14,6 +14,7 @@ export const footerSections = [
       { href: "/products/aims-engine", label: "AIMS v0.2（aims-engine）" },
       { href: "/products/jibunsite", label: "じぶんサイト" },
       { href: "/products/denki-scope", label: "Denki Scope" },
+      { href: "/products/zelux", label: "ZeLux" },
       { href: "/products/crmtaskchecker", label: "CRMタスクチェッカー" },
       { href: "/products/ngnd", label: "NGND" },
       { href: "/products/carelingual", label: "CareLingual" },
